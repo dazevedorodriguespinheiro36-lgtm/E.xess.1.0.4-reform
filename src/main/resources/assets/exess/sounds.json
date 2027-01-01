@@ -1,0 +1,4 @@
+{
+  "radar_beep": { "sounds": [ "exess:radar_beep" ], "subtitle": "exess.subtitle.radar_beep" },
+  "radar_on":   { "sounds": [ "exess:radar_on" ] }
+}

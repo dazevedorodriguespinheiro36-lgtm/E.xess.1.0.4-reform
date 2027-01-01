@@ -1,0 +1,22 @@
+E.xess 1.0.4 - mod de terror de xadrez (Minecraft 1.20.1 / Forge)
+
+COMO ATUALIZAR NO GITHUB
+1. Extraia o zip e abra a pasta "exess".
+2. No seu repositorio: botao "Add file" > "Upload files".
+3. Arraste: src, build.gradle, gradle.properties, settings.gradle e LEIA-ME.txt
+   (a pasta .github ja esta no repositorio; so precisa mandar de novo se criar um repositorio novo).
+4. Clique em "Commit changes". Abra a aba "Actions", espere ficar verde e baixe o artifact.
+5. No jogo: APAGUE o E.xess antigo da pasta mods antes de colocar o novo (dois E.xess juntos dao erro).
+   O arquivo novo se chama E.xess.1.0.4.jar.
+
+OBS: a 1.0.4 inclui uma DIMENSAO nova (Levy Evil). Se o jogo der erro ao abrir/criar mundo, mande o erro.
+
+COMANDOS DE TESTE (precisa de cheats ligados)
+  /exess status                      -> dia, se e noite, o que esta em campo, aparicoes da noite
+  /exess invocar peao|rainha|torre|bispo|cavalo|mittens|nightmare|rei|levy|rainhabranca
+  /exess levy                        -> vai para a dimensao Levy Evil
+  /exess voltar                      -> volta ao Overworld
+  /exess gato                        -> liga a fase final do Gato (normalmente dia 20)
+  /time set 13000                    -> vira noite   |   /time add 24000 -> passa um dia
+
+AJUSTES (dias, intervalos, distancias, chances): src/main/java/com/exess/mod/Balance.java
